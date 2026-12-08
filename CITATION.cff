@@ -1,0 +1,27 @@
+cff-version: "1.2.0"
+message: "If you use this dataset in your research, please cite the paper below."
+title: "RTFD-Dataset"
+type: "dataset"
+authors:
+  - name: "任中伟"
+  - name: "方维维"
+  - name: "许文元"
+  - name: "李中睿"
+  - name: "胡一寒"
+repository-code: "https://github.com/fangvv/RTFD-Dataset"
+url: "https://fangvv.github.io/RTFD-Dataset/"
+preferred-citation:
+  type: "article"
+  title: "面向轨道缺陷检测的联邦学习轻量化模型训练技术研究"
+  authors:
+    - name: "任中伟"
+    - name: "方维维"
+    - name: "许文元"
+    - name: "李中睿"
+    - name: "胡一寒"
+  journal: "铁道学报"
+  year: 2023
+  volume: "45"
+  issue: "4"
+  start: "77"
+  end: "83"

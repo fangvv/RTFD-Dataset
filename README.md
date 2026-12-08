@@ -132,7 +132,7 @@ RTFD-Dataset/
     author={任中伟 and 方维维 and 许文元 and 李中睿 and 胡一寒},
     journal={铁道学报},
     volume={45},
-    number={306},
+    number={4},
     pages={77--83},
     year={2023}
 }
